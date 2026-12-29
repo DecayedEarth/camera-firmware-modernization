@@ -1,0 +1,26 @@
+# Large vendor firmware binaries & unpacked dumps (download locally, never commit)
+firmware/
+work/
+*.DAT
+*.dat
+*.bin
+*.BIN
+*.elf
+*.dump
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Reverse engineering projects (Ghidra / IDA)
+*.gpr
+*.rep/
+*.idb
+*.i64
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
